@@ -44,3 +44,4 @@ if (ids.size !== posts.length) {
 mkdirSync(outDir, { recursive: true });
 copyFileSync(join(here, "POSTS.json"), join(outDir, "POSTS.json"));
 console.log(`POSTS.json copied to ${join(outDir, "POSTS.json")}`);
+console.log(`Handed in ${posts.length} post(s) from @${[...handles][0]}.`);
